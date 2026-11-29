@@ -319,6 +319,18 @@ entry:disabled {
 	color: @default_text_insensitive;
 	-gtk-icon-effect: dim;
 }
+window > frame > border:not(.flat),
+popover.entry-completion > contents {
+	background-color: @default_bg_normal;
+	border: none;
+	border-radius: 0;
+	box-shadow:
+		inset 2px 2px @default_bg_normal_bevel_hilight,
+		inset -2px -2px @default_bg_normal_bevel_shadow,
+		inset 1px 1px @default_bg_normal_bevel_shadow,
+		inset -1px -1px @default_bg_normal_bevel_hilight;
+	padding: 2px;
+}
 
 /**********
  * views	*
@@ -754,8 +766,7 @@ popover modelbutton {
 /***********
  * toolbar *
  ***********/
-toolbar,
-window > frame > border:not(.flat) {
+toolbar {
 	background-color: @default_bg_normal;
 	box-shadow:
     inset -2px -2px @default_bg_normal_bevel_shadow,
@@ -1396,6 +1407,13 @@ dialog > box > grid > notebook > stack > scrolledwindow {
 		inset 1px 7px @default_bg_normal_bevel_shadow,
 		inset 0px 6px @default_bg_normal;
 	padding: 5px;
+}
+
+/* required for Evolution auto-completion */
+entry > window.background > frame > box > scrolledwindow,
+popover.entry-completion > contents > scrolledwindow {
+	box-shadow: none;
+	padding: 0;
 }
 
 /****************
