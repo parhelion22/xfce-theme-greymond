@@ -12,6 +12,14 @@ menubar item label {
 	margin: .4em;
 }
 
+/************
+ * popovers *
+ ************/
+ popover.menu accelerator:disabled {
+	color: @default_fg_insensitive;
+	text-shadow: 1px 1px @default_fg_insensitive_shadow;
+}
+
 /****************
  * spinbutton *
  ****************/
