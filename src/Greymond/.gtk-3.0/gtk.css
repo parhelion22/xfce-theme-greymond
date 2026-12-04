@@ -485,11 +485,12 @@ menuitem > image {
 menuitem > arrow {
 	font-size: 1.6em;
 	margin: -.2em 0 -.2em 1em;
-	-gtk-icon-source: -gtk-icontheme("pan-right-symbolic");
+	-gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+	-gtk-icon-transform: rotate(-90deg);
 }
 menuitem > arrow.left {
 	margin: -.2em 1em -.2em 0;
-	-gtk-icon-source: -gtk-icontheme("pan-left-symbolic");
+	-gtk-icon-transform: rotate(90deg);
 }
 menu > arrow.top {
 	-gtk-icon-source: -gtk-icontheme("pan-up-symbolic");
